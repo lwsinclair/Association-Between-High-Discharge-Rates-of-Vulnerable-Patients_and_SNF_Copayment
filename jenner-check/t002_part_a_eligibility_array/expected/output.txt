@@ -1,0 +1,7 @@
+
+  Obs  BENE_ID   DEATH_DT  initial_occur  total_period  elig_sum  elig_bene
+-----  -------  ---------  -------------  ------------  --------  ---------
+    1  B001     .                      1            60        60          1
+    2  B002     .                      1            60        58          .
+    3  B003     12JAN2015              1            37        24          .
+

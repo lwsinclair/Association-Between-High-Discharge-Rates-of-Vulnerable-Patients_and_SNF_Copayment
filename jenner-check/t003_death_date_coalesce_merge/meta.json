@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_death_date_coalesce_merge",
+  "source_file": "SNF_Discontinuity_Data_Set_Creation_Public_Use.sas",
+  "source_blob_sha": "b2f9a4f2eefcc45af83bb4d6e5b9e44249f8796b",
+  "source_commit": "c6b467e7a3eb11f42a808a5edf8607f39394b7d4",
+  "tier": "real_data",
+  "notes": "Runs the author's BY-merge of five year-specific Denominator extracts plus the cascading if/else that coalesces DEATH_DT_12..DEATH_DT_16 into a single death date."
+}

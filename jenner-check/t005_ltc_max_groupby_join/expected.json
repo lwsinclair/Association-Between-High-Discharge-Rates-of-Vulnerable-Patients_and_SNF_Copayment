@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T02:18:44.741509Z",
+  "_captured_run_id": "r_019ed885e6647d32b2cd92447bb645af",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table medpar1216_hospsnf_elig_17_nh created.",
+    "NOTE: Table medpar1216_hospsnf_elig_18 created.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

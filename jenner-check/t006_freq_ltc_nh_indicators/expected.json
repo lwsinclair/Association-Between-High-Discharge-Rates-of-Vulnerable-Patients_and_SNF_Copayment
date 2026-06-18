@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T02:19:10.321507Z",
+  "_captured_run_id": "r_019ed886409d7b618462c5fca19c7ab1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote medpar1216_hospsnf_elig_18 (10 rows, 3 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T02:17:24.715850Z",
+  "_captured_run_id": "r_019ed884a9ce741088cb538fc9bb35f0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Denom1216_part_a_4 (3 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

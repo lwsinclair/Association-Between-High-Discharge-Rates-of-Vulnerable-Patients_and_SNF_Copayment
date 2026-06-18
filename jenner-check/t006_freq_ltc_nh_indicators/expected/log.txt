@@ -1,0 +1,17 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA medpar1216_hospsnf_elig_18
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote medpar1216_hospsnf_elig_18 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_ltc_prior100.spec.json
+NOTE: ODS plot written: freq_nh_stay_prior100.spec.json
+NOTE: PROC FREQ statement used.

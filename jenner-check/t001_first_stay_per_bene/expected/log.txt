@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA medpar1216_snf
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote medpar1216_snf (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=medpar1216_snf
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from medpar1216_snf.
+NOTE: Wrote medpar1216_snf (10 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA medpar1216_snf_first
+
+
+NOTE: Read 10 rows from medpar1216_snf.
+NOTE: Wrote medpar1216_snf_first (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=medpar1216_snf_first
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

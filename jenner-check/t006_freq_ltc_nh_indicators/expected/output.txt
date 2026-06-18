@@ -1,0 +1,13 @@
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+LTC_Prior100    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                       5     50.00            5        50.00
+1                       5     50.00           10       100.00
+
+                                              Cumulative    Cumulative
+NH_Stay_Prior100    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+0                           5     50.00            5        50.00
+1                           5     50.00           10       100.00

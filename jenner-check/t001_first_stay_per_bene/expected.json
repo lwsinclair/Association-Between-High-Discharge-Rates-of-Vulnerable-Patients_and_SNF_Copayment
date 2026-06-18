@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T02:16:21.209352Z",
+  "_captured_run_id": "r_019ed88383827b13b901a3513dbea4ce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote medpar1216_snf_first (5 rows, 6 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
